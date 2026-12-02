@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/sales-pipeline-board",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "type": "module",
   "description": "Track deal stages, next actions, and stalled opportunities in one workspace.",
